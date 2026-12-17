@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [Pa7r0n](https://github.com/Pa7r0n) project's [ICH_A12_plus_Ramdisk](https://github.com/Pa7r0n/ICH_A12_plus_Ramdisk). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # ICHA12A13 `v1.2`
 
 SSH ramdisk for **Apple A12 / A13** after pwned DFU with [usbliter8](https://github.com/prdgmshift/usbliter8).
